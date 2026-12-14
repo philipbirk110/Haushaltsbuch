@@ -1,0 +1,23 @@
+Haushaltsbuch auf GitHub Pages
+==============================
+
+Diese 6 Dateien gehören direkt in das Repository (nicht in einen Unterordner):
+
+  index.html             die App selbst
+  sw.js                  sorgt dafür, dass die App auch offline startet
+  manifest.webmanifest   Name und Farben für den Home-Bildschirm
+  icon-192.png           App-Symbol
+  icon-512.png           App-Symbol groß
+  apple-touch-icon.png   App-Symbol für das iPhone
+
+Hochladen:
+1. Repository auf github.com öffnen -> "Add file" -> "Upload files".
+2. Alle 6 Dateien hineinziehen -> "Commit changes".
+3. Settings -> Pages: Branch "main", Ordner "/ (root)" -> Save (nur nötig, falls Pages aus war).
+4. Nach ca. 1 Minute ist die App unter https://DEINNAME.github.io/REPOSITORY/ erreichbar.
+
+Auf dem iPhone:
+- Adresse in Safari öffnen -> Teilen -> "Zum Home-Bildschirm".
+- Wenn die alte Version noch angezeigt wird: App ganz schließen und neu öffnen.
+
+Bei späteren Updates reicht es, index.html und sw.js auszutauschen.
